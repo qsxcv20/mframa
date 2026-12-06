@@ -1,9 +1,36 @@
 {
- "generated_at_utc": "2026-12-06T07:46:09Z",
+ "generated_at_utc": "2026-12-06T20:41:09Z",
  "source": "NASA FIRMS VIIRS_NOAA21_NRT (firms.modaps.eosdis.nasa.gov)",
- "total_fires": 832,
- "accra_300km_24h_fires": 34,
+ "total_fires": 1076,
+ "accra_300km_24h_fires": 20,
  "fires": [
+  {
+   "lat": 10.9354,
+   "lon": 1.4547,
+   "frp": 89.5,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 10.9367,
+   "lon": 1.4576,
+   "frp": 61.1,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 10.788,
+   "lon": 1.2916,
+   "frp": 56.5,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
   {
    "lat": 9.3565,
    "lon": -1.7533,
@@ -68,6 +95,33 @@
    "acq_time": "1236"
   },
   {
+   "lat": 10.9353,
+   "lon": 1.4509,
+   "frp": 45.5,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 10.9368,
+   "lon": 1.4613,
+   "frp": 45.4,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 10.9271,
+   "lon": 1.4457,
+   "frp": 44.4,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
    "lat": 9.6786,
    "lon": -1.6161,
    "frp": 44.1,
@@ -77,6 +131,51 @@
    "acq_time": "1236"
   },
   {
+   "lat": 10.9327,
+   "lon": 1.4027,
+   "frp": 42.6,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 7.1181,
+   "lon": -1.1552,
+   "frp": 41.7,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 7.1185,
+   "lon": -1.1523,
+   "frp": 41.7,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 10.8323,
+   "lon": 1.3375,
+   "frp": 41.3,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 10.8338,
+   "lon": 1.3443,
+   "frp": 41.3,
+   "confidence": "l",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
    "lat": 11.0455,
    "lon": 0.9429,
    "frp": 40.2,
@@ -84,6 +183,33 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 10.9284,
+   "lon": 1.4214,
+   "frp": 39.4,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 10.9297,
+   "lon": 1.428,
+   "frp": 39.4,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 10.9257,
+   "lon": 1.439,
+   "frp": 38.9,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
   },
   {
    "lat": 9.5641,
@@ -122,6 +248,33 @@
    "acq_time": "1236"
   },
   {
+   "lat": 10.8329,
+   "lon": 1.3335,
+   "frp": 36.5,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 10.8343,
+   "lon": 1.3403,
+   "frp": 36.5,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 11.0902,
+   "lon": 1.439,
+   "frp": 36.1,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
    "lat": 9.4092,
    "lon": -2.222,
    "frp": 35.9,
@@ -129,6 +282,42 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1416"
+  },
+  {
+   "lat": 7.1173,
+   "lon": -1.161,
+   "frp": 35.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 7.1177,
+   "lon": -1.1581,
+   "frp": 35.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 10.9285,
+   "lon": 1.4175,
+   "frp": 35.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 10.9299,
+   "lon": 1.4242,
+   "frp": 35.1,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
   },
   {
    "lat": 9.6797,
@@ -167,6 +356,24 @@
    "acq_time": "1416"
   },
   {
+   "lat": 10.9312,
+   "lon": 1.4308,
+   "frp": 34.0,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 10.9326,
+   "lon": 1.4376,
+   "frp": 34.0,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
    "lat": 7.8231,
    "lon": -0.2014,
    "frp": 33.8,
@@ -203,6 +410,33 @@
    "acq_time": "1236"
   },
   {
+   "lat": 10.9257,
+   "lon": 1.4428,
+   "frp": 31.2,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 10.9312,
+   "lon": 1.4347,
+   "frp": 31.2,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 10.9326,
+   "lon": 1.4414,
+   "frp": 31.2,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
    "lat": 9.679,
    "lon": -1.6199,
    "frp": 30.6,
@@ -219,6 +453,24 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 10.7856,
+   "lon": 1.2886,
+   "frp": 30.4,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 10.7871,
+   "lon": 1.2956,
+   "frp": 30.4,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
   },
   {
    "lat": 8.6248,
@@ -239,6 +491,15 @@
    "acq_time": "1236"
   },
   {
+   "lat": 8.6234,
+   "lon": -3.2526,
+   "frp": 29.3,
+   "confidence": "l",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 8.7873,
    "lon": -3.2956,
    "frp": 29.0,
@@ -246,6 +507,33 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1416"
+  },
+  {
+   "lat": 10.8388,
+   "lon": 1.3667,
+   "frp": 28.6,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 10.8394,
+   "lon": 1.3716,
+   "frp": 28.6,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 10.4174,
+   "lon": -0.8581,
+   "frp": 28.5,
+   "confidence": "l",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 10.1241,
@@ -284,6 +572,24 @@
    "acq_time": "1416"
   },
   {
+   "lat": 10.931,
+   "lon": 1.3998,
+   "frp": 27.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 11.2769,
+   "lon": 1.2682,
+   "frp": 27.3,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
    "lat": 8.3899,
    "lon": 0.6809,
    "frp": 27.1,
@@ -291,6 +597,24 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 11.0888,
+   "lon": 1.4324,
+   "frp": 26.2,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 8.2887,
+   "lon": -2.6444,
+   "frp": 26.0,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 8.7817,
@@ -338,6 +662,42 @@
    "acq_time": "1416"
   },
   {
+   "lat": 11.0892,
+   "lon": 1.4327,
+   "frp": 23.6,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 11.0906,
+   "lon": 1.4393,
+   "frp": 23.6,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 11.1597,
+   "lon": 1.1878,
+   "frp": 23.6,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 11.1612,
+   "lon": 1.1947,
+   "frp": 23.6,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
    "lat": 11.0336,
    "lon": 0.8521,
    "frp": 22.8,
@@ -347,6 +707,33 @@
    "acq_time": "1236"
   },
   {
+   "lat": 9.5687,
+   "lon": -2.108,
+   "frp": 22.3,
+   "confidence": "l",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.5694,
+   "lon": -2.1025,
+   "frp": 22.3,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.6926,
+   "lon": -2.7546,
+   "frp": 22.3,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 10.244,
    "lon": -2.4301,
    "frp": 22.1,
@@ -354,6 +741,24 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1416"
+  },
+  {
+   "lat": 10.8018,
+   "lon": 1.3648,
+   "frp": 21.9,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 9.0368,
+   "lon": -3.3853,
+   "frp": 21.9,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 9.191,
@@ -372,6 +777,24 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 11.4123,
+   "lon": 1.3679,
+   "frp": 21.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 11.4192,
+   "lon": 1.3666,
+   "frp": 21.8,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
   },
   {
    "lat": 10.6743,
@@ -408,6 +831,24 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1416"
+  },
+  {
+   "lat": 10.8356,
+   "lon": 1.3472,
+   "frp": 20.6,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 10.9313,
+   "lon": 1.3958,
+   "frp": 20.5,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
   },
   {
    "lat": 9.402,
@@ -464,6 +905,15 @@
    "acq_time": "1236"
   },
   {
+   "lat": 10.8022,
+   "lon": 1.3609,
+   "frp": 19.7,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
    "lat": 8.0639,
    "lon": -0.777,
    "frp": 19.6,
@@ -471,6 +921,15 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 8.642,
+   "lon": -3.3778,
+   "frp": 19.6,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 10.6754,
@@ -527,6 +986,24 @@
    "acq_time": "1416"
   },
   {
+   "lat": 11.1556,
+   "lon": 1.203,
+   "frp": 19.0,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 11.1571,
+   "lon": 1.2099,
+   "frp": 19.0,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
    "lat": 9.8174,
    "lon": -1.1166,
    "frp": 18.7,
@@ -561,6 +1038,33 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1416"
+  },
+  {
+   "lat": 10.8309,
+   "lon": 1.3306,
+   "frp": 18.6,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 8.6237,
+   "lon": -3.3488,
+   "frp": 18.2,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 8.628,
+   "lon": -3.3494,
+   "frp": 18.2,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 10.5982,
@@ -635,6 +1139,15 @@
    "acq_time": "1416"
   },
   {
+   "lat": 6.9294,
+   "lon": -0.465,
+   "frp": 17.4,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 8.2558,
    "lon": -1.1106,
    "frp": 17.3,
@@ -662,6 +1175,51 @@
    "acq_time": "1416"
   },
   {
+   "lat": 11.2711,
+   "lon": 1.2056,
+   "frp": 17.2,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 11.2766,
+   "lon": 1.1974,
+   "frp": 17.2,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 11.2781,
+   "lon": 1.2042,
+   "frp": 17.2,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 8.6225,
+   "lon": -3.3573,
+   "frp": 17.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 8.6275,
+   "lon": -3.3536,
+   "frp": 17.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 10.1219,
    "lon": -1.6529,
    "frp": 17.0,
@@ -669,6 +1227,33 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 11.2741,
+   "lon": 1.2547,
+   "frp": 16.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 11.2755,
+   "lon": 1.2615,
+   "frp": 16.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 9.4255,
+   "lon": -2.3024,
+   "frp": 16.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 9.5922,
@@ -743,6 +1328,15 @@
    "acq_time": "1416"
   },
   {
+   "lat": 8.6228,
+   "lon": -3.2569,
+   "frp": 16.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 10.0132,
    "lon": -2.6541,
    "frp": 15.9,
@@ -750,6 +1344,60 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1416"
+  },
+  {
+   "lat": 11.4136,
+   "lon": 1.3745,
+   "frp": 15.9,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 11.415,
+   "lon": 1.3812,
+   "frp": 15.9,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 11.4206,
+   "lon": 1.3732,
+   "frp": 15.9,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 11.4219,
+   "lon": 1.3798,
+   "frp": 15.9,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 11.3156,
+   "lon": -0.9952,
+   "frp": 15.9,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 11.3161,
+   "lon": -0.9918,
+   "frp": 15.9,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 7.9077,
@@ -833,6 +1481,15 @@
    "acq_time": "1416"
   },
   {
+   "lat": 10.1287,
+   "lon": -2.3436,
+   "frp": 15.6,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 10.668,
    "lon": -1.1497,
    "frp": 15.5,
@@ -849,6 +1506,33 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1416"
+  },
+  {
+   "lat": 10.8272,
+   "lon": 1.3416,
+   "frp": 15.2,
+   "confidence": "l",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 9.0591,
+   "lon": -3.3531,
+   "frp": 15.2,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.0597,
+   "lon": -3.3487,
+   "frp": 15.2,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 8.2985,
@@ -905,6 +1589,15 @@
    "acq_time": "1236"
   },
   {
+   "lat": 11.1515,
+   "lon": 1.2183,
+   "frp": 14.9,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
    "lat": 10.6746,
    "lon": -0.3518,
    "frp": 14.8,
@@ -914,6 +1607,42 @@
    "acq_time": "1236"
   },
   {
+   "lat": 11.2725,
+   "lon": 1.2125,
+   "frp": 14.7,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 11.274,
+   "lon": 1.2193,
+   "frp": 14.7,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 10.6718,
+   "lon": -1.1371,
+   "frp": 14.7,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.4303,
+   "lon": -2.3032,
+   "frp": 14.6,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 8.8893,
    "lon": -3.377,
    "frp": 14.5,
@@ -921,6 +1650,15 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1416"
+  },
+  {
+   "lat": 9.6711,
+   "lon": -2.6671,
+   "frp": 14.4,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 8.7885,
@@ -1058,6 +1796,51 @@
    "acq_time": "1236"
   },
   {
+   "lat": 10.9325,
+   "lon": 1.4066,
+   "frp": 13.6,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 10.9339,
+   "lon": 1.4133,
+   "frp": 13.6,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 7.8645,
+   "lon": -0.4854,
+   "frp": 13.6,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 7.865,
+   "lon": -0.482,
+   "frp": 13.6,
+   "confidence": "l",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.8356,
+   "lon": -1.1502,
+   "frp": 13.5,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 7.8696,
    "lon": 1.1869,
    "frp": 13.4,
@@ -1103,6 +1886,15 @@
    "acq_time": "1236"
   },
   {
+   "lat": 9.0853,
+   "lon": -3.3254,
+   "frp": 13.3,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 10.6084,
    "lon": -0.9364,
    "frp": 13.2,
@@ -1139,6 +1931,15 @@
    "acq_time": "1236"
   },
   {
+   "lat": 10.7993,
+   "lon": 1.3471,
+   "frp": 13.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
    "lat": 8.7905,
    "lon": -1.3008,
    "frp": 12.9,
@@ -1148,6 +1949,15 @@
    "acq_time": "1236"
   },
   {
+   "lat": 10.4648,
+   "lon": -2.7571,
+   "frp": 12.9,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 10.7004,
    "lon": -0.9531,
    "frp": 12.8,
@@ -1155,6 +1965,33 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 9.0541,
+   "lon": -3.3568,
+   "frp": 12.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.0585,
+   "lon": -3.3574,
+   "frp": 12.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 10.417,
+   "lon": -0.8614,
+   "frp": 12.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 8.5119,
@@ -1184,6 +2021,24 @@
    "acq_time": "1236"
   },
   {
+   "lat": 10.8286,
+   "lon": 1.3335,
+   "frp": 12.6,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 11.3165,
+   "lon": -0.9883,
+   "frp": 12.6,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 9.109,
    "lon": -3.3242,
    "frp": 12.5,
@@ -1200,6 +2055,15 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 9.8354,
+   "lon": -1.1392,
+   "frp": 12.4,
+   "confidence": "l",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 8.841,
@@ -1274,6 +2138,15 @@
    "acq_time": "1416"
   },
   {
+   "lat": 9.8342,
+   "lon": -1.1487,
+   "frp": 12.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 9.8179,
    "lon": -1.0807,
    "frp": 11.9,
@@ -1299,6 +2172,15 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1416"
+  },
+  {
+   "lat": 9.568,
+   "lon": -2.1134,
+   "frp": 11.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 9.8042,
@@ -1391,6 +2273,33 @@
    "acq_time": "1416"
   },
   {
+   "lat": 9.0312,
+   "lon": -3.3932,
+   "frp": 11.5,
+   "confidence": "l",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.0318,
+   "lon": -3.3889,
+   "frp": 11.5,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.0362,
+   "lon": -3.3895,
+   "frp": 11.5,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 9.154,
    "lon": 0.7067,
    "frp": 11.4,
@@ -1461,6 +2370,15 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1416"
+  },
+  {
+   "lat": 11.1257,
+   "lon": -3.2421,
+   "frp": 11.3,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 7.9788,
@@ -1551,6 +2469,15 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 9.823,
+   "lon": -1.1536,
+   "frp": 11.0,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 9.6418,
@@ -1670,6 +2597,42 @@
    "acq_time": "1416"
   },
   {
+   "lat": 11.1523,
+   "lon": 1.2135,
+   "frp": 10.6,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 11.1538,
+   "lon": 1.2205,
+   "frp": 10.6,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 9.0859,
+   "lon": -3.3211,
+   "frp": 10.6,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 10.662,
+   "lon": -1.0457,
+   "frp": 10.6,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 11.3534,
    "lon": 0.4378,
    "frp": 10.5,
@@ -1686,6 +2649,24 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 10.707,
+   "lon": -0.9796,
+   "frp": 10.5,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 10.7074,
+   "lon": -0.9762,
+   "frp": 10.5,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 8.226,
@@ -1742,6 +2723,24 @@
    "acq_time": "1416"
   },
   {
+   "lat": 6.9282,
+   "lon": -0.4668,
+   "frp": 10.4,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 6.9286,
+   "lon": -0.4636,
+   "frp": 10.4,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 8.2488,
    "lon": 0.6725,
    "frp": 10.3,
@@ -1749,6 +2748,24 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 10.708,
+   "lon": -0.9805,
+   "frp": 10.3,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 10.7084,
+   "lon": -0.9771,
+   "frp": 10.3,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 10.3959,
@@ -1841,6 +2858,15 @@
    "acq_time": "1416"
   },
   {
+   "lat": 10.6624,
+   "lon": -1.0424,
+   "frp": 10.0,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 8.7065,
    "lon": -2.4995,
    "frp": 9.9,
@@ -1866,6 +2892,15 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1416"
+  },
+  {
+   "lat": 11.2768,
+   "lon": 1.2331,
+   "frp": 9.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
   },
   {
    "lat": 7.9358,
@@ -1913,6 +2948,15 @@
    "acq_time": "1416"
   },
   {
+   "lat": 10.2425,
+   "lon": -2.2606,
+   "frp": 9.5,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 9.9884,
    "lon": 1.1479,
    "frp": 9.4,
@@ -1929,6 +2973,24 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 10.0171,
+   "lon": -1.6159,
+   "frp": 9.4,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 10.2648,
+   "lon": -2.9919,
+   "frp": 9.4,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 8.2746,
@@ -1974,6 +3036,33 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 9.83,
+   "lon": -1.1526,
+   "frp": 9.2,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 11.3919,
+   "lon": 1.3712,
+   "frp": 9.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 11.3988,
+   "lon": 1.3698,
+   "frp": 9.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
   },
   {
    "lat": 11.0414,
@@ -2046,6 +3135,15 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1416"
+  },
+  {
+   "lat": 10.9353,
+   "lon": 1.4199,
+   "frp": 8.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
   },
   {
    "lat": 9.2141,
@@ -2156,6 +3254,33 @@
    "acq_time": "1416"
   },
   {
+   "lat": 11.3984,
+   "lon": 1.3706,
+   "frp": 8.4,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 11.404,
+   "lon": 1.3626,
+   "frp": 8.4,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 11.4053,
+   "lon": 1.3692,
+   "frp": 8.4,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
    "lat": 10.3827,
    "lon": -1.2485,
    "frp": 8.3,
@@ -2190,6 +3315,24 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1416"
+  },
+  {
+   "lat": 6.9304,
+   "lon": -0.6159,
+   "frp": 8.3,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 7.8703,
+   "lon": -0.4828,
+   "frp": 8.3,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 8.1285,
@@ -2363,6 +3506,24 @@
    "acq_time": "1416"
   },
   {
+   "lat": 7.34,
+   "lon": -3.0079,
+   "frp": 8.0,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 8.2756,
+   "lon": -1.2593,
+   "frp": 8.0,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 8.4754,
    "lon": -1.2691,
    "frp": 7.9,
@@ -2442,6 +3603,24 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1416"
+  },
+  {
+   "lat": 9.0603,
+   "lon": -3.3443,
+   "frp": 7.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 10.8224,
+   "lon": 1.3343,
+   "frp": 7.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 8.5094,
@@ -2543,6 +3722,33 @@
    "acq_time": "1416"
   },
   {
+   "lat": 7.4469,
+   "lon": -0.8434,
+   "frp": 7.7,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 7.4473,
+   "lon": -0.8404,
+   "frp": 7.7,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.4073,
+   "lon": -1.434,
+   "frp": 7.7,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 8.2072,
    "lon": -0.6209,
    "frp": 7.6,
@@ -2586,6 +3792,33 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1416"
+  },
+  {
+   "lat": 9.8174,
+   "lon": -1.156,
+   "frp": 7.6,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.8221,
+   "lon": -1.1599,
+   "frp": 7.6,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.8225,
+   "lon": -1.1567,
+   "frp": 7.6,
+   "confidence": "l",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 7.8711,
@@ -2633,6 +3866,15 @@
    "acq_time": "1236"
   },
   {
+   "lat": 9.586,
+   "lon": -1.165,
+   "frp": 7.5,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 8.3936,
    "lon": 0.6807,
    "frp": 7.4,
@@ -2678,6 +3920,15 @@
    "acq_time": "1236"
   },
   {
+   "lat": 9.0307,
+   "lon": -3.3975,
+   "frp": 7.3,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 10.3693,
    "lon": -1.2512,
    "frp": 7.2,
@@ -2703,6 +3954,15 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1416"
+  },
+  {
+   "lat": 11.3915,
+   "lon": 1.3719,
+   "frp": 7.2,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
   },
   {
    "lat": 7.944,
@@ -2739,6 +3999,42 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 10.4133,
+   "lon": -0.858,
+   "frp": 7.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 10.4138,
+   "lon": -0.8547,
+   "frp": 7.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 10.4187,
+   "lon": -0.8587,
+   "frp": 7.1,
+   "confidence": "l",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 10.4191,
+   "lon": -0.8554,
+   "frp": 7.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 7.911,
@@ -2784,6 +4080,42 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 7.2032,
+   "lon": -0.9433,
+   "frp": 6.9,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 7.2036,
+   "lon": -0.9403,
+   "frp": 6.9,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 8.006,
+   "lon": -1.1365,
+   "frp": 6.9,
+   "confidence": "h",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 8.0064,
+   "lon": -1.1335,
+   "frp": 6.9,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 8.7503,
@@ -2840,6 +4172,33 @@
    "acq_time": "1416"
   },
   {
+   "lat": 7.0512,
+   "lon": -0.3559,
+   "frp": 6.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.4289,
+   "lon": -2.3134,
+   "frp": 6.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.8524,
+   "lon": -2.7813,
+   "frp": 6.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 9.3588,
    "lon": -1.7415,
    "frp": 6.7,
@@ -2874,6 +4233,15 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 9.0703,
+   "lon": -3.3368,
+   "frp": 6.7,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 8.3239,
@@ -3110,6 +4478,60 @@
    "acq_time": "1236"
   },
   {
+   "lat": 6.1437,
+   "lon": -0.1289,
+   "frp": 6.3,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1357"
+  },
+  {
+   "lat": 7.0855,
+   "lon": -0.8264,
+   "frp": 6.3,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 7.0859,
+   "lon": -0.8234,
+   "frp": 6.3,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 7.1405,
+   "lon": -0.4897,
+   "frp": 6.3,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 7.1453,
+   "lon": -0.4937,
+   "frp": 6.3,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 7.1457,
+   "lon": -0.4905,
+   "frp": 6.3,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 9.137,
    "lon": 0.7402,
    "frp": 6.2,
@@ -3153,6 +4575,60 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1416"
+  },
+  {
+   "lat": 7.1397,
+   "lon": -0.4897,
+   "frp": 6.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 7.1445,
+   "lon": -0.4937,
+   "frp": 6.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 7.1449,
+   "lon": -0.4905,
+   "frp": 6.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.8358,
+   "lon": -1.1361,
+   "frp": 6.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.8362,
+   "lon": -1.1329,
+   "frp": 6.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 11.2686,
+   "lon": -1.069,
+   "frp": 6.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 8.6281,
@@ -3236,6 +4712,33 @@
    "acq_time": "1418"
   },
   {
+   "lat": 8.276,
+   "lon": -1.2564,
+   "frp": 6.0,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.6415,
+   "lon": -1.2403,
+   "frp": 6.0,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 11.269,
+   "lon": -1.0656,
+   "frp": 6.0,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 8.4894,
    "lon": -0.2977,
    "frp": 5.9,
@@ -3279,6 +4782,33 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 6.9628,
+   "lon": -0.4929,
+   "frp": 5.9,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 8.6295,
+   "lon": -3.2403,
+   "frp": 5.9,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 8.6334,
+   "lon": -3.2452,
+   "frp": 5.9,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 9.178,
@@ -3362,6 +4892,15 @@
    "acq_time": "1416"
   },
   {
+   "lat": 7.72,
+   "lon": 1.1838,
+   "frp": 5.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 9.2239,
    "lon": -1.0075,
    "frp": 5.7,
@@ -3432,6 +4971,24 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1416"
+  },
+  {
+   "lat": 9.6919,
+   "lon": -2.7595,
+   "frp": 5.7,
+   "confidence": "l",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.6966,
+   "lon": -2.7601,
+   "frp": 5.7,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 9.1273,
@@ -3515,6 +5072,24 @@
    "acq_time": "1418"
   },
   {
+   "lat": 7.2176,
+   "lon": -0.4712,
+   "frp": 5.5,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 7.218,
+   "lon": -0.468,
+   "frp": 5.5,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 8.7132,
    "lon": 1.3521,
    "frp": 5.4,
@@ -3558,6 +5133,51 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 6.5174,
+   "lon": -0.418,
+   "frp": 5.4,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 8.6284,
+   "lon": -3.249,
+   "frp": 5.4,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.0412,
+   "lon": -3.3859,
+   "frp": 5.4,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.1876,
+   "lon": -3.2335,
+   "frp": 5.4,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.1882,
+   "lon": -3.2291,
+   "frp": 5.4,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 8.9602,
@@ -3605,6 +5225,15 @@
    "acq_time": "1416"
   },
   {
+   "lat": 7.0512,
+   "lon": -0.3545,
+   "frp": 5.3,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 9.4472,
    "lon": -2.1075,
    "frp": 5.2,
@@ -3641,6 +5270,33 @@
    "acq_time": "1416"
   },
   {
+   "lat": 6.9092,
+   "lon": -0.6019,
+   "frp": 5.2,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 6.93,
+   "lon": -0.619,
+   "frp": 5.2,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.403,
+   "lon": -1.4274,
+   "frp": 5.2,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 9.9085,
    "lon": -0.6468,
    "frp": 5.1,
@@ -3666,6 +5322,51 @@
    "daynight": "N",
    "acq_date": "2026-12-06",
    "acq_time": "113"
+  },
+  {
+   "lat": 9.096,
+   "lon": -3.3135,
+   "frp": 5.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.4034,
+   "lon": -1.4244,
+   "frp": 5.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 10.823,
+   "lon": 1.3392,
+   "frp": 5.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 10.8236,
+   "lon": 1.344,
+   "frp": 5.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 11.2947,
+   "lon": -3.1284,
+   "frp": 5.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 7.7532,
@@ -3731,6 +5432,42 @@
    "acq_time": "1416"
   },
   {
+   "lat": 6.9085,
+   "lon": -0.021,
+   "frp": 5.0,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 7.3953,
+   "lon": -0.3057,
+   "frp": 5.0,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 7.3957,
+   "lon": -0.3023,
+   "frp": 5.0,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 11.1212,
+   "lon": -3.241,
+   "frp": 5.0,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 10.6492,
    "lon": 0.1482,
    "frp": 4.9,
@@ -3785,6 +5522,42 @@
    "acq_time": "1416"
   },
   {
+   "lat": 10.0953,
+   "lon": -2.5662,
+   "frp": 4.9,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 11.3245,
+   "lon": -3.2257,
+   "frp": 4.9,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 11.4488,
+   "lon": -0.8714,
+   "frp": 4.9,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 11.4492,
+   "lon": -0.8679,
+   "frp": 4.9,
+   "confidence": "l",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 11.2809,
    "lon": 0.5041,
    "frp": 4.8,
@@ -3819,6 +5592,24 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 9.1085,
+   "lon": -3.2884,
+   "frp": 4.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.4077,
+   "lon": -1.4311,
+   "frp": 4.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 10.6579,
@@ -3891,6 +5682,15 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 8.0076,
+   "lon": -1.1246,
+   "frp": 4.7,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 8.9378,
@@ -4010,6 +5810,69 @@
    "acq_time": "1236"
   },
   {
+   "lat": 10.8092,
+   "lon": 1.3596,
+   "frp": 4.3,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1218"
+  },
+  {
+   "lat": 6.9148,
+   "lon": -0.8463,
+   "frp": 4.3,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 8.0035,
+   "lon": -1.0417,
+   "frp": 4.3,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.8281,
+   "lon": -1.1543,
+   "frp": 4.3,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.8286,
+   "lon": -1.1512,
+   "frp": 4.3,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.8337,
+   "lon": -1.1519,
+   "frp": 4.3,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 10.3514,
+   "lon": -2.7995,
+   "frp": 4.3,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 8.4272,
    "lon": 0.5319,
    "frp": 4.2,
@@ -4035,6 +5898,15 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 7.5231,
+   "lon": -0.7613,
+   "frp": 4.2,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 11.338,
@@ -4073,6 +5945,69 @@
    "acq_time": "1236"
   },
   {
+   "lat": 6.8349,
+   "lon": 0.4408,
+   "frp": 4.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 6.8539,
+   "lon": -0.66,
+   "frp": 4.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 7.0827,
+   "lon": -0.8226,
+   "frp": 4.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 7.0873,
+   "lon": -0.8264,
+   "frp": 4.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 7.0877,
+   "lon": -0.8234,
+   "frp": 4.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 7.9259,
+   "lon": -1.1194,
+   "frp": 4.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.1079,
+   "lon": -3.2927,
+   "frp": 4.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 8.6314,
    "lon": 0.8985,
    "frp": 4.0,
@@ -4098,6 +6033,24 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 6.8864,
+   "lon": -0.4999,
+   "frp": 4.0,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 6.8869,
+   "lon": -0.4968,
+   "frp": 4.0,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 8.7166,
@@ -4154,6 +6107,42 @@
    "acq_time": "1236"
   },
   {
+   "lat": 6.6911,
+   "lon": 0.4184,
+   "frp": 3.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.3117,
+   "lon": -1.2643,
+   "frp": 3.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.312,
+   "lon": -1.2613,
+   "frp": 3.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.881,
+   "lon": -2.634,
+   "frp": 3.8,
+   "confidence": "l",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 9.7779,
    "lon": 1.1648,
    "frp": 3.7,
@@ -4190,6 +6179,15 @@
    "acq_time": "1236"
   },
   {
+   "lat": 7.8095,
+   "lon": -0.2468,
+   "frp": 3.7,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 7.7059,
    "lon": 0.7522,
    "frp": 3.6,
@@ -4215,6 +6213,15 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1416"
+  },
+  {
+   "lat": 10.1158,
+   "lon": -1.5294,
+   "frp": 3.6,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 10.1112,
@@ -4289,6 +6296,33 @@
    "acq_time": "1416"
   },
   {
+   "lat": 8.0118,
+   "lon": -1.1258,
+   "frp": 3.5,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.8258,
+   "lon": -2.5638,
+   "frp": 3.5,
+   "confidence": "l",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 10.1149,
+   "lon": -1.5282,
+   "frp": 3.5,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 8.4918,
    "lon": -1.1839,
    "frp": 3.4,
@@ -4314,6 +6348,15 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 7.4808,
+   "lon": -0.7857,
+   "frp": 3.4,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 10.6546,
@@ -4406,6 +6449,33 @@
    "acq_time": "1236"
   },
   {
+   "lat": 6.9901,
+   "lon": -0.7528,
+   "frp": 3.2,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 7.0614,
+   "lon": -1.0852,
+   "frp": 3.2,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 7.8114,
+   "lon": -0.2478,
+   "frp": 3.2,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 9.9295,
    "lon": 1.1074,
    "frp": 3.1,
@@ -4458,6 +6528,15 @@
    "daynight": "N",
    "acq_date": "2026-12-06",
    "acq_time": "111"
+  },
+  {
+   "lat": 7.4565,
+   "lon": -0.8106,
+   "frp": 3.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 10.0042,
@@ -4550,6 +6629,33 @@
    "acq_time": "1236"
   },
   {
+   "lat": 9.6052,
+   "lon": -1.1387,
+   "frp": 3.0,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 10.9386,
+   "lon": -1.314,
+   "frp": 3.0,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 10.939,
+   "lon": -1.3108,
+   "frp": 3.0,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 9.4478,
    "lon": -2.1113,
    "frp": 2.9,
@@ -4595,6 +6701,15 @@
    "acq_time": "1236"
   },
   {
+   "lat": 10.9446,
+   "lon": -1.3081,
+   "frp": 2.9,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 10.632,
    "lon": -0.1541,
    "frp": 2.8,
@@ -4620,6 +6735,15 @@
    "daynight": "D",
    "acq_date": "2026-12-05",
    "acq_time": "1236"
+  },
+  {
+   "lat": 6.9934,
+   "lon": -0.7518,
+   "frp": 2.8,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 10.7894,
@@ -4667,6 +6791,15 @@
    "acq_time": "1236"
   },
   {
+   "lat": 6.9373,
+   "lon": -0.4857,
+   "frp": 2.7,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 9.179,
    "lon": -0.9486,
    "frp": 2.6,
@@ -4683,6 +6816,24 @@
    "daynight": "N",
    "acq_date": "2026-12-06",
    "acq_time": "113"
+  },
+  {
+   "lat": 9.1794,
+   "lon": -3.3273,
+   "frp": 2.6,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 10.3238,
+   "lon": -3.1528,
+   "frp": 2.6,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 10.8001,
@@ -4746,6 +6897,24 @@
    "daynight": "N",
    "acq_date": "2026-12-06",
    "acq_time": "113"
+  },
+  {
+   "lat": 9.9013,
+   "lon": -2.7329,
+   "frp": 2.4,
+   "confidence": "l",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 11.295,
+   "lon": -3.1306,
+   "frp": 2.4,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 9.7448,
@@ -4820,6 +6989,15 @@
    "acq_time": "130"
   },
   {
+   "lat": 9.7089,
+   "lon": -1.1251,
+   "frp": 2.2,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
    "lat": 9.457,
    "lon": -2.1021,
    "frp": 2.1,
@@ -4881,6 +7059,24 @@
    "daynight": "N",
    "acq_date": "2026-12-06",
    "acq_time": "113"
+  },
+  {
+   "lat": 6.4704,
+   "lon": -0.3659,
+   "frp": 2.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
+  },
+  {
+   "lat": 9.6764,
+   "lon": -1.1722,
+   "frp": 2.1,
+   "confidence": "n",
+   "daynight": "D",
+   "acq_date": "2026-12-06",
+   "acq_time": "1359"
   },
   {
    "lat": 9.4196,
