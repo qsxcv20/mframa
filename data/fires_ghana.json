@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-27T05:57:34Z",
+ "generated_at_utc": "2026-12-27T13:34:29Z",
  "source": "NASA FIRMS VIIRS_NOAA21_NRT (firms.modaps.eosdis.nasa.gov)",
  "total_fires": 2846,
- "accra_300km_24h_fires": 146,
+ "accra_300km_24h_fires": 60,
  "fires": [
   {
    "lat": 8.6725,
